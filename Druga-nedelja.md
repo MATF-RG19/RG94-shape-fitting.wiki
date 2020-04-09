@@ -4,7 +4,7 @@
 * Kreiran pod i traka na koju se smestaju oblici
 * Napravljeni oblici i ram za sliku na zidu
 
-https://github.com/MATF-RG19/RG94-shape-fitting/blob/master/Screenshots/week2.png
+![week2](https://github.com/MATF-RG19/RG94-shape-fitting/blob/master/Screenshots/week2.png)
 
 ## Plan za narednu nedelju:
 

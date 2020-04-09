@@ -10,5 +10,5 @@
 
 ## Plan za narednu nedelju:
 * Napraviti objekte
-* Postaviti osvetljenje/sencenje
+* Postaviti pod i traku
 

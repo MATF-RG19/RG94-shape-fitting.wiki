@@ -8,5 +8,6 @@
 
 
 ## Plan za narednu nedelju:
-* Tekstura sobe
-* Tekstura slike i trake
+* Sredjivanje objekata na traci
+* Doradjivanje iscrtavanja objekata na slici(dodatne informacije za objekte)
+* Sredjivanje animacije objekata

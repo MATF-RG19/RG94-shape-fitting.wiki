@@ -9,6 +9,7 @@
 
 ## Plan za narednu nedelju:
 * Animacija odabira objekta sa trake
+* Animacija odabira objekta sa slike
 * Animacija poredjenja objekata sa trake i slike
 
 
